@@ -1,0 +1,122 @@
+Folder PATH listing
+Volume serial number is A0CA-1FD3
+C:.
+³   App.tsx
+³   Attributions.md
+³   index.css
+³   main.tsx
+³   structure.txt
+³   
+ÃÄÄÄcomponents
+³   ³   Breadcrumbs.tsx
+³   ³   DashboardLayout.tsx
+³   ³   Footer.tsx
+³   ³   Navbar.tsx
+³   ³   ProtectedRoute.tsx
+³   ³   
+³   ÃÄÄÄfigma
+³   ³       ImageWithFallback.tsx
+³   ³       
+³   ÀÄÄÄui
+³           accordion.tsx
+³           alert-dialog.tsx
+³           alert.tsx
+³           aspect-ratio.tsx
+³           avatar.tsx
+³           badge.tsx
+³           breadcrumb.tsx
+³           button.tsx
+³           calendar.tsx
+³           card.tsx
+³           carousel.tsx
+³           chart.tsx
+³           checkbox.tsx
+³           collapsible.tsx
+³           command.tsx
+³           context-menu.tsx
+³           dialog.tsx
+³           drawer.tsx
+³           dropdown-menu.tsx
+³           form.tsx
+³           hover-card.tsx
+³           input-otp.tsx
+³           input.tsx
+³           label.tsx
+³           menubar.tsx
+³           navigation-menu.tsx
+³           pagination.tsx
+³           popover.tsx
+³           progress.tsx
+³           radio-group.tsx
+³           resizable.tsx
+³           scroll-area.tsx
+³           select.tsx
+³           separator.tsx
+³           sheet.tsx
+³           sidebar.tsx
+³           skeleton.tsx
+³           slider.tsx
+³           sonner.tsx
+³           switch.tsx
+³           table.tsx
+³           tabs.tsx
+³           textarea.tsx
+³           toggle-group.tsx
+³           toggle.tsx
+³           tooltip.tsx
+³           use-mobile.ts
+³           utils.ts
+³           
+ÃÄÄÄcontext
+³       AuthContext.tsx
+³       
+ÃÄÄÄguidelines
+³       Guidelines.md
+³       
+ÃÄÄÄlib
+³       mockData.ts
+³       
+ÃÄÄÄpages
+³       AddAddressPage.tsx
+³       AddressListPage.tsx
+³       AdminDashboard.tsx
+³       AdminSettingsPage.tsx
+³       AuctionDetailPage.tsx
+³       AuctionsListPage.tsx
+³       CashoutPage.tsx
+³       ContactSupportPage.tsx
+³       CreateAuctionPage.tsx
+³       DashboardHome.tsx
+³       DeliveryOptionsPage.tsx
+³       EditAddressPage.tsx
+³       EditAuctionPage.tsx
+³       FAQPage.tsx
+³       FavoritesPage.tsx
+³       ForgotPasswordPage.tsx
+³       HelpPage.tsx
+³       HomePage.tsx
+³       InvoicePage.tsx
+³       LoginPage.tsx
+³       ManageAuctionsPage.tsx
+³       ManageUsersPage.tsx
+³       MyBidsPage.tsx
+³       MyListingsPage.tsx
+³       MyOrdersPage.tsx
+³       NotificationsPage.tsx
+³       OrderDetailPage.tsx
+³       OrderHistoryPage.tsx
+³       OrderReviewPage.tsx
+³       OrderSuccessPage.tsx
+³       PaymentManagementPage.tsx
+³       PaymentStatusPage.tsx
+³       PrivacyPolicyPage.tsx
+³       ProfilePage.tsx
+³       RegisterPage.tsx
+³       ReportsPage.tsx
+³       ResetPasswordPage.tsx
+³       TermsAndConditionsPage.tsx
+³       WonAuctionsPage.tsx
+³       
+ÀÄÄÄstyles
+        globals.css
+        
